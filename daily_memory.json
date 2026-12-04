@@ -1,9 +1,9 @@
 {
   "last_topics": [
-    "Google unveils Gemini 4 Live and Live Translate, undercutting ElevenLabs and flagship OpenAI voice models by 3x",
-    "Nvidia debuts new AI models at GTC Washington, including Nemotron 4 Super and Jev-like decision model",
-    "Nvidia partners with big chip co. Cerebras to boost agentic AI inference - Data Center Dynamics",
-    "DeepSeek May Halt Open-Weight Release of Frontier Models Over Cyber Risks - PYMNTS.com",
-    "New open-source Linux Nvidia GPU driver unlocks hidden performance and features"
+    "MiniMax M4 is here: a new frontier model optimized for non-Nvidia chips with open weights to come",
+    "We tested 9 frontier AI models on real-world debugging: Gemini 4 Neon leads, Amazon Ergo undercuts Qwen by 6.5x, and every model missed the same trap",
+    "Nvidia and Cerebras team up on AI inference - CASRAI",
+    "DeepSeek Sets Risk-Based Conditions For Future Open-Weight Model Releases - The Information",
+    "Amazon debuts open weights AI model Ergo running at up to 2,200 tokens per second on its Trainium chips"
   ]
 }
