@@ -1,9 +1,9 @@
 {
   "last_topics": [
-    "Dev's open-source program lets Nvidia and AMD GPUs share VRAM directly in one PC",
-    "Open-source project splits one GeForce RTX 3090 between four virtual machines without Nvidia’s vGPU license",
-    "DeepSeek V4.1-Flash-1214 arrives as open weights under MIT License with autonomous desktop control",
-    "China's DeepSeek trained its newest AI on Huawei’s Ascend 950DT alongside Nvidia GPUs",
-    "NVIDIA Prepares “Limited Return” of RTX 3070 Ti 8 GB GPU In Asian Markets, With Availability Starting This Month From MSI & Gigabyte - Wccftech"
+    "Nvidia says nearly 1/5 of AI agent decisions are simple enough to hand to its open Nemotron 3.5 Decision",
+    "I tried Ollama, llama.cpp, and vLLM, but LM Studio is the only one that made local AI click - How-To Geek",
+    "Superheat touts prototype AI server that creates home hot water by generating inference tokens with two RTX 4090s",
+    "AI agents at Anthropic now outnumber employees 8 to 1",
+    "DeepSeek’s Latest V4.1 Flash AI Model Can Already Run On A Single RTX 3090, Hits 27 Tokens Per Second On An RTX 5090 Thanks To Open-Source Tool - Wccftech"
   ]
 }
