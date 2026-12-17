@@ -1,9 +1,9 @@
 {
   "last_topics": [
-    "Nvidia says nearly 1/5 of AI agent decisions are simple enough to hand to its open Nemotron 3.5 Decision",
-    "I tried Ollama, llama.cpp, and vLLM, but LM Studio is the only one that made local AI click - How-To Geek",
-    "Superheat touts prototype AI server that creates home hot water by generating inference tokens with two RTX 4090s",
-    "AI agents at Anthropic now outnumber employees 8 to 1",
-    "DeepSeek’s Latest V4.1 Flash AI Model Can Already Run On A Single RTX 3090, Hits 27 Tokens Per Second On An RTX 5090 Thanks To Open-Source Tool - Wccftech"
+    "Developers build an open-source OS that runs AI agents inside an Nvidia GPU",
+    "Developers build an open-source OS that runs AI agents inside an Nvidia GPU — GCPU ditches CPU round-trips to run Bash, Git, and Python in VRAM, claims sandboxes 130x faster than on a CPU - Tom's Hardware",
+    "Gimlet Labs serves up Nvidia GPUs on Cerebras' dinner-plate-sized chips for super-fast inference - The Register",
+    "Nvidia may not be restarting RTX 3070 Ti production after all",
+    "LM Studio vs Ollama: 4 Slots vs 1, $20 Cloud Tiers - shattered.io"
   ]
 }
