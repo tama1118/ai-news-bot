@@ -1,9 +1,9 @@
 {
   "last_topics": [
-    "Developers build an open-source OS that runs AI agents inside an Nvidia GPU",
-    "Developers build an open-source OS that runs AI agents inside an Nvidia GPU — GCPU ditches CPU round-trips to run Bash, Git, and Python in VRAM, claims sandboxes 130x faster than on a CPU - Tom's Hardware",
-    "Gimlet Labs serves up Nvidia GPUs on Cerebras' dinner-plate-sized chips for super-fast inference - The Register",
-    "Nvidia may not be restarting RTX 3070 Ti production after all",
-    "LM Studio vs Ollama: 4 Slots vs 1, $20 Cloud Tiers - shattered.io"
+    "Cut Diffusion Model Latency on RTX GPUs with Torch-TensorRT-RTX - NVIDIA Developer",
+    "Free vibe coded project brings GPU enhancement and 10x frame generation to movies and videos on PC",
+    "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s - WIRED",
+    "Ollama vs LM Studio: Which Local AI App Is Better for Beginners? - Online Tech Tips",
+    "Before Buying More GPUs, Rethink AI Inference - HPCwire"
   ]
 }
