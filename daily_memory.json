@@ -1,9 +1,9 @@
 {
   "last_topics": [
-    "Open-source driver supports using Nvidia and AMD GPUs with Apple M4",
-    "Four NVIDIA GPUs From 2017 Run DeepSeek V4.1 Flash At Up To 284 Tokens Per Second Without CUDA, Support 10.5 Million-Token Context - Wccftech",
-    "Enthusiast mods $310 auction-junk RTX 2080 Ti to have more VRAM than an RTX 5080 and as many CUDA cores as an RTX 5060 Ti — 22GB GPU still games like an RTX 5060, outguns RTX 5080 memory for larger AI models - Tom's Hardware",
-    "Mac External GPU Breakthrough: Windfall Open-Source Driver Runs RTX 6000 on M4, AI Inference Nearly 5x Faster - BigGo Finance",
-    "Rust engine runs DeepSeek V4.1 Flash on four 2017 Nvidia GPUs without CUDA - MLQ.ai"
+    "Startup's free DLSS rival brings AI upscaling and ray reconstruction to Nvidia, AMD, and Intel GPUs",
+    "$2,100 copper PC case weighs 52 pounds, cools an RTX 5060 and Core Ultra 7 265K without fans",
+    "How to Run ARTEX on a Local Model: Ollama and vLLM Setups - OrcaRouter",
+    "Free tool unlocks disabled CUDA cores on RTX 40-series GPUs without a VBIOS flash — RTX 4080 hits RTX 4080 Super core count while RTX 4050 laptop gains 20% more cores - Tom's Hardware",
+    "Chinese GPU maker Moore Threads unveils AI inference chip - Tech in Asia"
   ]
 }
